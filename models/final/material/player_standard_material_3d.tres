@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://g3or6lmkh567"]
+
+[ext_resource type="Texture2D" uid="uid://d3wfnatymi0hq" path="res://models/final/final_Eye_Texture.png" id="1_7v35m"]
+
+[resource]
+albedo_color = Color(0.9929301, 0.9929301, 0.99293, 1)
+albedo_texture = ExtResource("1_7v35m")

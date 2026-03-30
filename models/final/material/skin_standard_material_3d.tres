@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://0uingase8lyc"]
+
+[ext_resource type="Texture2D" uid="uid://bvshdw761g63r" path="res://models/final/final_Skin_BasecolorBake.png" id="1_hrven"]
+
+[resource]
+albedo_texture = ExtResource("1_hrven")

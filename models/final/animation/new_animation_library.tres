@@ -1,0 +1,8 @@
+[gd_resource type="AnimationLibrary" format=3 uid="uid://bny1705arfv6p"]
+
+[ext_resource type="Animation" uid="uid://d2tsrtfveh5c" path="res://models/final/animation/walk.res" id="1_8wgat"]
+
+[resource]
+_data = {
+&"walk": ExtResource("1_8wgat")
+}

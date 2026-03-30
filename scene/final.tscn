@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://cqhmufau0gmf3"]
+
+[ext_resource type="PackedScene" uid="uid://bjcpnjufck31f" path="res://models/final/final.glb" id="1_h0aww"]
+[ext_resource type="Material" uid="uid://0uingase8lyc" path="res://models/final/material/skin_standard_material_3d.tres" id="2_qt6nr"]
+[ext_resource type="Material" uid="uid://g3or6lmkh567" path="res://models/final/material/player_standard_material_3d.tres" id="3_7678y"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fp1em"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6gx7d"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhfh8"]
+albedo_color = Color(1, 1, 0.007843138, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ijlv"]
+albedo_color = Color(0.7378722, 0.6967602, 3.85046e-07, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_awkn3"]
+albedo_color = Color(1, 0.5627181, 0.7623934, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iquii"]
+albedo_color = Color(0.8131657, 0.14248323, 0.6175813, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xethn"]
+albedo_color = Color(0.86435205, 0, 0.20875433, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i6nld"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lo1d8"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_572a1"]
+albedo_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m4l06"]
+albedo_color = Color(0.06782818, 0.46788424, 0.99999994, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3fwds"]
+albedo_color = Color(0.16748491, 0.13133144, 0.0048999754, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_77v52"]
+albedo_color = Color(0.1749008, 0.1493851, 0.019881912, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5m5f7"]
+albedo_color = Color(0.14132094, 0.09807623, 0.0039981916, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ijprh"]
+albedo_color = Color(0.19807407, 0.14787945, 0.0029997972, 1)
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_tvybu"]
+
+[node name="final" unique_id=1572449785 instance=ExtResource("1_h0aww")]
+
+[node name="Skeleton3D" parent="rig" parent_id_path=PackedInt32Array(272936064) index="2" unique_id=2081823636]
+bones/3/rotation = Quaternion(-0.17793168, -1.0987923e-07, -2.2554127e-08, 0.9840429)
+bones/15/rotation = Quaternion(0.24725169, -0.24157706, 0.9215806, -0.17662546)
+bones/26/rotation = Quaternion(0.24950029, -0.2068378, 0.94046724, -0.10241672)
+bones/38/rotation = Quaternion(0.29190874, -0.32604343, 0.8657802, -0.24271323)
+bones/83/rotation = Quaternion(-0.120761864, 0.97806907, 0.07508672, -0.1521829)
+bones/86/rotation = Quaternion(-0.050657425, 0.9407893, 0.079180814, -0.32569897)
+bones/106/rotation = Quaternion(-0.2231641, 0.65201944, -0.006850833, 0.7245837)
+bones/107/rotation = Quaternion(-0.2231641, -0.65201944, 0.006850833, 0.7245837)
+bones/145/rotation = Quaternion(2.942111e-08, 0.077323355, 5.3772066e-08, 0.9970061)
+bones/148/rotation = Quaternion(0.050548203, 8.787496e-08, -1.8167647e-08, 0.99872166)
+bones/159/rotation = Quaternion(-2.7724369e-08, -0.07732319, 2.3770784e-08, 0.9970061)
+bones/179/rotation = Quaternion(-0.00067015353, 0.92161334, -0.3881056, 0.0015911344)
+bones/190/rotation = Quaternion(0.05054806, 7.426607e-08, 9.179438e-10, 0.99872166)
+bones/191/rotation = Quaternion(0.9815381, -0.009306072, -0.15605372, 0.11019895)
+bones/193/rotation = Quaternion(0.981538, -0.009306086, -0.15605396, 0.11019894)
+bones/247/rotation = Quaternion(-0.12025786, 0.56739914, -0.49923232, 0.64371073)
+bones/253/rotation = Quaternion(0.0031486936, 0.9969207, -0.018220784, 0.07620523)
+bones/258/rotation = Quaternion(0.019472716, 0.00023396591, -0.08125065, 0.99650353)
+bones/259/rotation = Quaternion(0.0031486936, 0.9969207, -0.018220784, 0.07620523)
+bones/262/rotation = Quaternion(-0.018271102, -0.09355144, -0.0028310388, 0.9954428)
+bones/265/rotation = Quaternion(0.019472716, 0.00023396591, -0.08125065, 0.99650353)
+bones/277/rotation = Quaternion(0.0031486936, 0.9969207, -0.018220784, 0.07620523)
+bones/278/rotation = Quaternion(0.0039218613, 0.41254103, 0.38340905, 0.82631236)
+bones/291/rotation = Quaternion(0.08101492, -6.392806e-05, -0.048923858, 0.9955115)
+bones/294/rotation = Quaternion(0.08101492, -6.392806e-05, -0.048923858, 0.9955115)
+bones/295/rotation = Quaternion(-0.002734165, -0.14031637, -0.008656959, 0.99006516)
+bones/310/rotation = Quaternion(-0.02293018, 6.143863e-05, -0.08973995, 0.9957013)
+bones/313/rotation = Quaternion(-0.02293018, 6.143863e-05, -0.08973995, 0.9957013)
+bones/329/rotation = Quaternion(-0.06744722, -5.129589e-05, 0.036415603, 0.9970581)
+bones/332/rotation = Quaternion(-0.06744722, -5.129589e-05, 0.036415603, 0.9970581)
+bones/345/rotation = Quaternion(-0.072337635, 0.83168256, -0.0906117, 0.543011)
+bones/371/rotation = Quaternion(-0.120257854, -0.56739926, 0.4992322, 0.64371073)
+bones/379/rotation = Quaternion(0.07641127, 5.2786778e-05, 0.015939033, 0.996949)
+bones/382/rotation = Quaternion(0.019472705, -0.00023406194, 0.08125066, 0.99650353)
+bones/385/rotation = Quaternion(0.07641127, 5.2786778e-05, 0.015939033, 0.996949)
+bones/389/rotation = Quaternion(0.019472705, -0.00023406194, 0.08125066, 0.99650353)
+bones/392/rotation = Quaternion(-0.0182728, 0.09355048, 0.002830998, 0.99544287)
+bones/402/rotation = Quaternion(0.003922123, -0.41254115, -0.38340902, 0.8263123)
+bones/415/rotation = Quaternion(0.08101492, 6.401109e-05, 0.04892392, 0.9955115)
+bones/418/rotation = Quaternion(0.08101492, 6.401109e-05, 0.04892392, 0.9955115)
+bones/419/rotation = Quaternion(-0.0027343915, 0.14031638, 0.008656932, 0.99006516)
+bones/440/rotation = Quaternion(-0.014423553, 0.13268302, 0.009328232, 0.9910097)
+bones/453/rotation = Quaternion(-0.06744733, 5.1351937e-05, -0.036415596, 0.9970581)
+bones/456/rotation = Quaternion(-0.06744733, 5.1351937e-05, -0.036415596, 0.9970581)
+
+[node name="DEF-spine_006" parent="rig/Skeleton3D" index="0" unique_id=1979605351]
+transform = Transform3D(1, 2.309264e-13, -2.4158453e-13, -1.5987212e-13, 0.9999997, 5.364418e-07, 8.526513e-14, -4.3213367e-07, 0.9999994, 1.032168e-14, 1.3868409, -0.01301029)
+
+[node name="BezierCurve" parent="rig/Skeleton3D" index="1" unique_id=1556722945]
+surface_material_override/0 = SubResource("StandardMaterial3D_fp1em")
+
+[node name="Plane" parent="rig/Skeleton3D" index="3" unique_id=1508857969]
+blend_shapes/Smile_eye = 0.63829786
+surface_material_override/0 = ExtResource("2_qt6nr")
+
+[node name="Plane_003" parent="rig/Skeleton3D" index="5" unique_id=1304404344]
+surface_material_override/0 = SubResource("StandardMaterial3D_6gx7d")
+surface_material_override/1 = SubResource("StandardMaterial3D_bhfh8")
+surface_material_override/2 = SubResource("StandardMaterial3D_7ijlv")
+
+[node name="Plane_004" parent="rig/Skeleton3D" index="6" unique_id=1187662084]
+surface_material_override/0 = SubResource("StandardMaterial3D_awkn3")
+surface_material_override/1 = SubResource("StandardMaterial3D_iquii")
+
+[node name="Plane_006" parent="rig/Skeleton3D" index="8" unique_id=484738818]
+surface_material_override/0 = SubResource("StandardMaterial3D_xethn")
+surface_material_override/1 = SubResource("StandardMaterial3D_i6nld")
+
+[node name="Plane_007" parent="rig/Skeleton3D" index="9" unique_id=1294430039]
+surface_material_override/0 = SubResource("StandardMaterial3D_lo1d8")
+surface_material_override/1 = SubResource("StandardMaterial3D_572a1")
+
+[node name="Plane_008" parent="rig/Skeleton3D" index="10" unique_id=1672277228]
+surface_material_override/0 = SubResource("StandardMaterial3D_m4l06")
+
+[node name="Plane_010" parent="rig/Skeleton3D" index="12" unique_id=2053225645]
+surface_material_override/0 = SubResource("StandardMaterial3D_3fwds")
+
+[node name="Plane_013" parent="rig/Skeleton3D" index="13" unique_id=281222721]
+surface_material_override/0 = SubResource("StandardMaterial3D_77v52")
+
+[node name="Sphere_003" parent="rig/Skeleton3D" index="18" unique_id=412518584]
+surface_material_override/0 = ExtResource("3_7678y")
+surface_material_override/1 = ExtResource("3_7678y")
+
+[node name="Plane_011" parent="rig/Skeleton3D" index="19" unique_id=1178226550]
+surface_material_override/0 = SubResource("StandardMaterial3D_5m5f7")
+
+[node name="Plane_012" parent="rig/Skeleton3D" index="20" unique_id=331981874]
+surface_material_override/0 = SubResource("StandardMaterial3D_ijprh")
+
+[node name="Skeleton3D" parent="metarig" parent_id_path=PackedInt32Array(1987303215) index="0" unique_id=387225253]
+bones/53/rotation = Quaternion(-5.6281092e-08, 0.66654396, 0.7454657, -5.0322686e-08)
+bones/54/rotation = Quaternion(-5.6281092e-08, 0.66654396, 0.7454657, -5.0322686e-08)
+
+[node name="AnimationTree" type="AnimationTree" parent="." index="142" unique_id=1803589785]
+tree_root = SubResource("AnimationNodeBlendTree_tvybu")
+anim_player = NodePath("../AnimationPlayer")
